@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Chen - Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <div class="loader">
+        <h1>Wellcome </h1>
+        <h1>To visit</h1>
+        <h1>My Portfolio</h1>
+    </div>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <div class="nav-logo">Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="mobile-menu-btn" class="mobile-menu-btn">☰</button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden">
+            <div style="padding: 1rem; background: white; border-top: 1px solid #e5e7eb;">
+                <a href="#home" style="display: block; padding: 0.5rem 0; color: #374151; text-decoration: none;">Home</a>
+                <a href="#about" style="display: block; padding: 0.5rem 0; color: #374151; text-decoration: none;">About</a>
+                <a href="#skills" style="display: block; padding: 0.5rem 0; color: #374151; text-decoration: none;">Skills</a>
+                <a href="#projects" style="display: block; padding: 0.5rem 0; color: #374151; text-decoration: none;">Projects</a>
+                <a href="#contact" style="display: block; padding: 0.5rem 0; color: #374151; text-decoration: none;">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        
+        <div class="hero-content">            
+            <!-- Main Heading -->
+            <div class="fade-in">
+                <h1 class="hero-title">
+                    Bhupendra <span class="name">Dayne</span>
+                </h1>
+                <div style="width: 96px; height: 4px; background: linear-gradient(135deg, #60a5fa, #a78bfa); margin: 0 auto; border-radius: 2px;"></div>
+            </div>
+            
+            <!-- Professional Title -->
+            <div class="fade-in">
+                <p class="hero-subtitle">
+                    <span id="typing-text" class="typing">Frontend Developer</span>
+                </p>
+                <p class="hero-description">
+                     
+                </p>
+            </div>
+            
+            <!-- CTA Buttons -->
+            <div class="fade-in hero-buttons">
+                <a href="#projects" class="btn-primary">
+                    <span>View My Work</span>
+                    <span>→</span>
+                </a>
+                <a href="#contact" class="btn-secondary">
+                    Get In Touch
+                </a>
+                 <a href="#" class="btn-secondary">
+                    Download Resume
+                </a>
+            </div>
+            
+            <!-- Stats -->
+            <div class="fade-in hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label"> MINI Projects </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Lamguage</div>
+                </div>
+                  <div class="stat-item">
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Month learnig</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator
+        <div class="scroll-indicator">
+            <div class="scroll-indicator-inner">
+                <div class="scroll-dot"></div>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-white">
+        <div class="container">
+            <div class="text-center fade-in">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="fade-in">
+                    <div class="about-image">
+                       <img src="./person.jpg" alt="">
+                    </div>
+                </div>
+                <div class="fade-in about-content">
+                    <h3>Passionate Frontend Developer</h3>
+                    <p>
+                         I'm a passionate and creative frontend developer with a strong interest in building
+                          responsive and user-friendly websites. Although I'm a fresher, I've developed several personal
+                           projects using HTML, CSS, JavaScript, and React that showcase my skills and attention to detail.
+
+                    </p>
+                    <p>
+                            I love transforming ideas into clean, functional designs that provide smooth user experiences.
+                             I'm always eager to explore new technologies, learn modern tools, and continuously grow as a developer.
+                              When I'm not coding, I enjoy sketching UI ideas and discovering new trends in web design.
+
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag react">React</span>
+                        <span class="tech-tag vue">Swiper js</span>
+                        <span class="tech-tag js">JavaScript</span>
+                        <span class="tech-tag css">CSS3</span>
+                           <span class="tech-tag js">Locomotive js</span>
+                              <span class="tech-tag vue">GSAP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-gray">
+        <div class="container">
+            <div class="text-center fade-in">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="fade-in">
+                    <div class="skill-card">
+                        <h3>Frontend Technologies</h3>
+                        <div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar js" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">React</span>
+                                    <span class="skill-percentage">60%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar react" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">CSS3</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar css" data-width="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Swiper js</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar vue" data-width="80"></div>
+                                </div>
+                            </div>
+                              <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">locomotive js</span>
+                                    <span class="skill-percentage">50%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar js" data-width="60"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <div class="skill-card">
+                        <h3>Tools & Others</h3>
+                        <div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Git</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar git" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Figma</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar figma" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Node.js</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar node" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Responsive Design</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar responsive" data-width="92"></div>
+                                </div>
+                            </div>
+                             <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Tailwind Css</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar css" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-white">
+        <div class="container">
+            <div class="text-center fade-in">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card blue fade-in">
+                    <div class="project-image blue">
+                         <img src="amazon.jpg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Amazon Clone</h3>
+                            <div class="project-status">
+                                <div class="status-dot green"></div>
+                                <div class="status-dot blue"></div>
+                                <div class="status-dot purple"></div>
+                            </div>
+                        </div>
+                        <p class="project-description">I created an Amazon clone using HTML, CSS, and JavaScript</p>
+                        <div class="project-tags">
+                            <span class="project-tag react">HTML</span>
+                            <span class="project-tag node">CSS</span>
+                            <span class="project-tag mongo">JavaScript</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-links">
+                                <a href="amazonaclonee.netlify.app" class="project-link demo">
+                                    <span>Live Demo</span>
+                                    <span>↗</span>
+                                </a>
+                                <a href="#" class="project-link code">
+                                    <span>⚡</span>
+                                    <span>Code</span>
+                                </a>
+                            </div>
+                            <div class="project-year">2024</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card green fade-in">
+                    <div class="project-image green">
+                         <img src="./lazarev.webp" alt="">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Lazarev website</h3>
+                            <div class="project-status">
+                                <div class="status-dot green"></div>
+                                <div class="status-dot blue"></div>
+                                <div class="status-dot purple"></div>
+                            </div>
+                        </div>
+                        <p class="project-description">Fully responsive Lazare website built using HTML, CSS & JavaScript. Includes smooth scrolling (Locomotive) and animations with GSAP.</p>
+                        <div class="project-tags">
+                            <span class="project-tag vue">HTML</span>
+                            <span class="project-tag firebase">CSS</span>
+                            <span class="project-tag tailwind">JavaScript</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-links">
+                                <a href="https://lazarevui.netlify.app/" class="project-link demo">
+                                    <span>Live Demo</span>
+                                    <span>↗</span>
+                                </a>
+                                <a href="#" class="project-link code">
+                                    <span>⚡</span>
+                                    <span>Code</span>
+                                </a>
+                            </div>
+                            <div class="project-year">2024</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card purple fade-in">
+                    <div class="project-image purple">
+                         <img src="./sundown.png" alt="">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Sundwon website</h3>
+                            <div class="project-status">
+                                <div class="status-dot purple"></div>
+                                <div class="status-dot pink"></div>
+                                <div class="status-dot orange"></div>
+                            </div>
+                        </div>
+                        <p class="project-description">I created a fully responsive frontend website for Sundown Studio using HTML, CSS, and JavaScript. Locomotive Scroll was used for smooth scrolling and Swiper.js for interactive sliders.</p>
+                        <div class="project-tags">
+                            <span class="project-tag html">HTML</span>
+                            <span class="project-tag css">CSS3</span>
+                            <span class="project-tag js">JavaScript</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-links">
+                                <a href="https://sundownclonee.netlify.app/" class="project-link demo">
+                                    <span>Live Demo</span>
+                                    <span>↗</span>
+                                </a>
+                                <a href="#" class="project-link code">
+                                    <span>⚡</span>
+                                    <span>Code</span>
+                                </a>
+                            </div>
+                            <div class="project-year">2024</div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-gray">
+        <div class="container" style="max-width: 1000px;">
+            <div class="text-center fade-in">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p style="color: #6b7280; font-size: 1.1rem; margin-bottom: 4rem;">Let's work together to bring your ideas to life!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="fade-in contact-info">
+                    <h3>Contact Information</h3>
+                    <div>
+                        <div class="contact-item">
+                            <div class="contact-icon email">✉</div>
+                            <div class="contact-details">
+                                <p>Email</p>
+                                <p>bhupendradayne@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon phone">📱</div>
+                            <div class="contact-details">
+                                <p>Phone</p>
+                                <p>91-8643008286</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon location">📍</div>
+                            <div class="contact-details">
+                                <p>Location</p>
+                                <p>Khandwa</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Follow Me</h4>
+                        <div class="social-buttons">
+                            <button class="social-btn facebook"><i class="ri-github-fill"></i></button>
+                            <button class="social-btn twitter"><i class="ri-instagram-line"></i></button>
+                            <button class="social-btn linkedin"><i class="ri-linkedin-box-fill"></i></button>
+                            <button class="social-btn github"><i class="ri-twitter-line"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-input" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-input form-textarea" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">Send Message</button>
+                        <p class="form-note">
+                             This is a sample contact form
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Bhupendra Dayne. All rights reserved.</p>
+            <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+    
+ <script src="script.js"></script>
+</body>
+</html>
